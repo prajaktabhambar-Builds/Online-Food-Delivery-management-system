@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>FoodExpress - Home</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #f8f8f8;
+}
+
+/* Navbar */
+nav {
+    background: #333;
+    padding: 12px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: orange;
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(to right, #ff5722, #ff9800);
+    color: white;
+}
+
+.hero h1 {
+    font-size: 45px;
+    animation: fadeIn 2s;
+}
+
+.hero p {
+    font-size: 20px;
+}
+
+/* Button */
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: white;
+    color: #ff5722;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: black;
+    color: white;
+    transform: scale(1.1);
+}
+
+/* Features */
+.features {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 40px;
+    gap: 20px;
+}
+
+.box {
+    width: 220px;
+    padding: 20px;
+    background: white;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+.box:hover {
+    transform: translateY(-10px);
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from {opacity:0; transform: translateY(30px);}
+    to {opacity:1; transform: translateY(0);}
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    background: #333;
+    color: white;
+    padding: 15px;
+}
+</style>
+
+</head>
+<body>
+
+<!-- SAME NAVBAR (important for connection) -->
+<nav>
+<a href="index.html">Home</a>
+<a href="menu.html">Menu</a>
+<a href="info.html">Info</a>
+<a href="order.html">Order</a>
+<a href="cart.html">Cart</a>
+<a href="checkout.html">Checkout</a>
+<a href="contact.html">Contact</a>
+<a href="about.html">About</a>
+</nav>
+
+<!-- Hero Section -->
+<div class="hero">
+    <h1>Welcome to FoodExpress 🍔</h1>
+    <p>Fast Food Delivery Service</p>
+
+    <!-- CONNECTED BUTTON -->
+    <a href="menu.html" class="btn">View Menu</a>
+</div>
+
+<!-- Features -->
+<div class="features">
+
+    <div class="box">
+        <h3>🚀 Fast Delivery</h3>
+        <p>Get food in 30 minutes</p>
+    </div>
+
+    <div class="box">
+        <h3>🍔 Fresh Food</h3>
+        <p>Quality ingredients used</p>
+    </div>
+
+    <div class="box">
+        <h3>💳 Easy Payment</h3>
+        <p>Secure payment system</p>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 FoodExpress</p>
+</footer>
+
+</body>
+</html>
